@@ -1,4 +1,4 @@
-# app_ex01
+# flutter_todo
 
 A new Flutter project.
 
